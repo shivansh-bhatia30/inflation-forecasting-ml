@@ -1,0 +1,45 @@
+{
+  "demo_data": false,
+  "test_months": 36,
+  "test_period": "Jan 2023 - Dec 2025",
+  "results": [
+    {
+      "model": "naive (last month)",
+      "RMSE (pp)": 0.843,
+      "MAE (pp)": 0.632,
+      "direction correct %": NaN,
+      "RMSE vs AR": "10.3%"
+    },
+    {
+      "model": "AR",
+      "RMSE (pp)": 0.764,
+      "MAE (pp)": 0.571,
+      "direction correct %": 61.1,
+      "RMSE vs AR": "0.0%"
+    },
+    {
+      "model": "Random Forest",
+      "RMSE (pp)": 0.855,
+      "MAE (pp)": 0.668,
+      "direction correct %": 55.6,
+      "RMSE vs AR": "11.9%"
+    },
+    {
+      "model": "XGBoost",
+      "RMSE (pp)": 0.804,
+      "MAE (pp)": 0.627,
+      "direction correct %": 63.9,
+      "RMSE vs AR": "5.2%"
+    }
+  ],
+  "top_features": {
+    "infl_lag1": 0.4059999883174896,
+    "food_lag1": 0.22100000083446503,
+    "infl_lag12": 0.039000000804662704,
+    "base_effect": 0.03700000047683716,
+    "infl_lag10": 0.028999999165534973,
+    "infl_lag2": 0.02500000037252903,
+    "food_lag2": 0.023000000044703484,
+    "mom_lag1": 0.023000000044703484
+  }
+}

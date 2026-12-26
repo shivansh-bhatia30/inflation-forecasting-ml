@@ -1,0 +1,5 @@
+model,RMSE (pp),MAE (pp),direction correct %,RMSE vs AR
+naive (last month),0.843,0.632,,10.3%
+AR,0.764,0.571,61.1,0.0%
+Random Forest,0.855,0.668,55.6,11.9%
+XGBoost,0.804,0.627,63.9,5.2%
